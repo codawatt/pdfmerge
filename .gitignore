@@ -64,3 +64,5 @@ build/
 
 # Jupyter (if ever used)
 .ipynb_checkpoints/
+/requirements-dev.txt
+/requirements.txt
